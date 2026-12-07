@@ -5,7 +5,7 @@ Bem-vindo ao meu repositório de projetos acadêmicos, estudos de caso e experi�
 ## Índice de Projetos
 
 * [Machine Learning: Classificação Morfológica de Peixes com SVM](./machine-learning/classificacao-svm-peixes)
-* [Machine Learning: Classificação de Aprovação de Empréstimos com SVM](./machine-learning/classificacao-summit-loan-risk-prediction)
+* [Machine Learning: Classificação de Aprovação de Cartão de Crédito com SVM](./machine-learning/classificacao-summit-credit-card-approval)
 
 ## Organização
 
