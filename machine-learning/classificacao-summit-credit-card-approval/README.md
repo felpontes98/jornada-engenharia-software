@@ -42,7 +42,7 @@ Na matriz de confusão, observamos 66 solicitações não aprovadas corretamente
 python -m pip install -r requirements.txt
 ```
 
-Abrimos `summit-loan-risk-prediction.ipynb` em um ambiente Jupyter ou no VS Code e executamos as células em ordem.
+Abrimos `summit-credit-card-approval.ipynb` em um ambiente Jupyter ou no VS Code e executamos as células em ordem.
 
 ## Autores
 
